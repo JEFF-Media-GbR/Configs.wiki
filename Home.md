@@ -1,3 +1,1 @@
-Welcome to the issue-tracker wiki!
-
-You can find Placeholders on sidebar
+Please choose a topic from the sidebar.
