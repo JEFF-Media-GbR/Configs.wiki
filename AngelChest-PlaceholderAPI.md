@@ -1,7 +1,7 @@
 # PlaceholderAPI
 
 AngelChest features some placeholders to use with PlaceholderAPI. If `<ID>` is included in a placeholder's name, `<ID>`
-must be replaced with any integer. Please note that the `<ID>` cannot be less than 1.
+must be replaced with an integer corresponding to the AngelChest's ID, starting with 1.
 
 ## List of placeholders
 
