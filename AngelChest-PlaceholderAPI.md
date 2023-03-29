@@ -13,6 +13,8 @@ must be replaced with an integer corresponding to the AngelChest's ID, starting 
 
 `%angelchest_price_fetch%`: Amount of money needed to teleport the AngelChest to yourself
 
+`%angelchest_price_open%`: Amount of money needed to open an AngelChest
+
 `%angelchest_isactive_<ID>%`: Returns "true" when the player has an AngelChest with this ID, otherwise "false"
 
 `%angelchest_time_<ID>%`: Remaining time for this AngelChest. Returns an empty String if no AngelChest with this ID
